@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maison du Cuivre | Contact</title><link rel="stylesheet" href="assets/styles.css"></head><body>
+<header><div class="container nav">
+<a class="brand" href="index.html"><img class="logo-img hidden" data-logo-image alt="Logo"><span class="logo-fallback" data-logo-text>MC</span><span data-site-name>Maison du Cuivre</span></a>
+<button class="menu">☰</button>
+<nav><a href="index.html">Accueil</a><a href="services.html">Services</a><a href="produits.html">Produits</a><a href="contact.html">Contact</a><a class="btn" href="contact.html">Demander un devis</a></nav>
+</div></header>
+
+<section class="page-hero"><div class="container"><h1 data-contact-title></h1><p data-contact-intro></p></div></section>
+<section class="section"><div class="container contact-grid"><div><span class="eyebrow">Coordonnées</span><h2>Restons en contact</h2><p><strong>Téléphone :</strong> <span data-phone></span></p><p><strong>Email :</strong> <span data-email></span></p><p><strong>Adresse :</strong> <span data-address></span></p></div>
+<form id="clientRequestForm" class="form" onsubmit="saveClientRequest(event)"><input id="clientName" name="name" placeholder="Nom et prénom" required><input id="clientEmail" name="email" type="email" placeholder="Email" required><input id="clientPhone" name="phone" placeholder="Téléphone" required><select id="requestType" name="type" required><option value="">Type de demande</option><option value="Devis">Devis</option><option value="Commande">Commande</option><option value="Produit">Information produit</option><option value="Projet professionnel">Projet professionnel</option></select><input id="requestedProduct" name="product" placeholder="Produit souhaité (facultatif)"><textarea id="clientMessage" name="message" placeholder="Votre message" required></textarea><button class="btn">Envoyer</button><p id="requestSuccess" class="notice hidden">Merci ! Votre demande a été enregistrée.</p></form></div></section>
+
+<footer><div class="container footer-grid">
+<div><div class="brand"><img class="logo-img hidden" data-logo-image alt="Logo"><span class="logo-fallback" data-logo-text>MC</span><span data-site-name></span></div><p data-footer-text></p><div class="socials"><a data-facebook>Facebook</a><a data-instagram>Instagram</a><a data-tiktok>TikTok</a><a data-whatsapp>WhatsApp</a></div></div>
+<div><strong>Navigation</strong><p><a href="services.html">Services</a><br><a href="produits.html">Produits</a><br><a href="contact.html">Contact</a></p></div>
+<div><strong>Contact</strong><p><span data-phone></span><br><span data-email></span><br><span data-address></span></p></div>
+</div><div class="container small">Dernière mise à jour : <span data-updated-date></span> · <a href="admin.html">Administration</a></div></footer>
+<script src="assets/main.js"></script><script src="assets/requests.js"></script>
+</body></html>

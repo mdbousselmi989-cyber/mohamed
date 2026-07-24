@@ -1,0 +1,21 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maison du Cuivre | Accueil</title><link rel="stylesheet" href="assets/styles.css"></head><body>
+<header><div class="container nav">
+<a class="brand" href="index.html"><img class="logo-img hidden" data-logo-image alt="Logo"><span class="logo-fallback" data-logo-text>MC</span><span data-site-name>Maison du Cuivre</span></a>
+<button class="menu">☰</button>
+<nav><a href="index.html">Accueil</a><a href="services.html">Services</a><a href="produits.html">Produits</a><a href="contact.html">Contact</a><a class="btn" href="contact.html">Demander un devis</a></nav>
+</div></header>
+
+<section class="hero"><div class="container hero-content"><span class="eyebrow">Artisanat tunisien</span><h1 data-hero-title></h1><p data-hero-text></p><div class="actions"><a class="btn" href="produits.html" data-hero-button1></a><a class="btn outline" style="color:white" href="contact.html" data-hero-button2></a></div></div></section>
+<section class="section"><div class="container"><div class="split"><div><span class="eyebrow">Notre histoire</span><h2 data-about-title></h2><p class="lead" data-about-text></p><a class="btn" href="services.html">Découvrir nos services</a></div><img data-about-image src="assets/images/about.svg"></div></div></section>
+<section class="section alt"><div class="container"><span class="eyebrow">Nos collections</span><h2 data-home-section-title></h2><p class="lead" data-home-section-text></p><div id="homeCards" class="grid"></div></div></section>
+<section class="section"><div class="container"><div class="features"><div class="feature"><strong>100 % fait main</strong><span>Chaque pièce est façonnée par nos artisans.</span></div><div class="feature"><strong>Sur mesure</strong><span>Dimensions et finitions personnalisables.</span></div><div class="feature"><strong>Qualité durable</strong><span>Matériaux sélectionnés et finition soignée.</span></div><div class="feature"><strong>Livraison nationale</strong><span>Disponible dans toute la Tunisie.</span></div></div></div></section>
+<section class="section"><div class="container banner"><div><span class="eyebrow">Votre projet</span><h2>Créons ensemble une pièce qui vous ressemble.</h2></div><a class="btn" href="contact.html">Demander un devis</a></div></section>
+<script>document.addEventListener("DOMContentLoaded",async()=>renderCards("homeCards",await getBlocks("home")))</script>
+
+<footer><div class="container footer-grid">
+<div><div class="brand"><img class="logo-img hidden" data-logo-image alt="Logo"><span class="logo-fallback" data-logo-text>MC</span><span data-site-name></span></div><p data-footer-text></p><div class="socials"><a data-facebook>Facebook</a><a data-instagram>Instagram</a><a data-tiktok>TikTok</a><a data-whatsapp>WhatsApp</a></div></div>
+<div><strong>Navigation</strong><p><a href="services.html">Services</a><br><a href="produits.html">Produits</a><br><a href="contact.html">Contact</a></p></div>
+<div><strong>Contact</strong><p><span data-phone></span><br><span data-email></span><br><span data-address></span></p></div>
+</div><div class="container small">Dernière mise à jour : <span data-updated-date></span> · <a href="admin.html">Administration</a></div></footer>
+<script src="assets/main.js"></script>
+</body></html>

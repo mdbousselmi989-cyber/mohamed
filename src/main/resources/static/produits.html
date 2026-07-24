@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maison du Cuivre | Produits</title><link rel="stylesheet" href="assets/styles.css"></head><body>
+<header><div class="container nav">
+<a class="brand" href="index.html"><img class="logo-img hidden" data-logo-image alt="Logo"><span class="logo-fallback" data-logo-text>MC</span><span data-site-name>Maison du Cuivre</span></a>
+<button class="menu">☰</button>
+<nav><a href="index.html">Accueil</a><a href="services.html">Services</a><a href="produits.html">Produits</a><a href="contact.html">Contact</a><a class="btn" href="contact.html">Demander un devis</a></nav>
+</div></header>
+
+<section class="page-hero"><div class="container"><h1 data-products-title></h1><p data-products-intro></p></div></section>
+<section class="section"><div class="container"><div id="categoryCards" class="grid"></div></div></section>
+<script>document.addEventListener("DOMContentLoaded",async()=>renderCards("categoryCards",await getBlocks("category")))</script>
+
+<footer><div class="container footer-grid">
+<div><div class="brand"><img class="logo-img hidden" data-logo-image alt="Logo"><span class="logo-fallback" data-logo-text>MC</span><span data-site-name></span></div><p data-footer-text></p><div class="socials"><a data-facebook>Facebook</a><a data-instagram>Instagram</a><a data-tiktok>TikTok</a><a data-whatsapp>WhatsApp</a></div></div>
+<div><strong>Navigation</strong><p><a href="services.html">Services</a><br><a href="produits.html">Produits</a><br><a href="contact.html">Contact</a></p></div>
+<div><strong>Contact</strong><p><span data-phone></span><br><span data-email></span><br><span data-address></span></p></div>
+</div><div class="container small">Dernière mise à jour : <span data-updated-date></span> · <a href="admin.html">Administration</a></div></footer>
+<script src="assets/main.js"></script>
+</body></html>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900">
+    <defs>
+      <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#29170f"/>
+        <stop offset=".52" stop-color="#9f5b2b"/>
+        <stop offset="1" stop-color="#e1ba82"/>
+      </linearGradient>
+      <pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse">
+        <circle cx="14" cy="14" r="3" fill="rgba(255,255,255,.13)"/>
+      </pattern>
+    </defs>
+    <rect width="1400" height="900" fill="url(#g)"/>
+    <rect width="1400" height="900" fill="url(#p)"/>
+    <circle cx="1120" cy="170" r="240" fill="rgba(255,255,255,.08)"/>
+    <circle cx="180" cy="780" r="330" fill="rgba(0,0,0,.14)"/>
+    <text x="100" y="410" font-family="Georgia,serif" font-size="86" font-weight="700" fill="#fff">Installation</text>
+    <text x="103" y="480" font-family="Arial,sans-serif" font-size="38" fill="#fff5e8">Conseil et accompagnement</text>
+    </svg>
